@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biodata | Zulfikar's Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@600;700;800&family=Michroma&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Optional: If you have a local Butler font file in your folder, uncomment and update the path below
+    @font-face {
+      font-family: "Butler";
+      src: url("Butler-Bold.woff2") format("woff2"),
+           url("Butler-Bold.ttf") format("truetype");
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    */
+
+    .biodata-hero-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      margin-bottom: 2rem;
+      padding: 0.5rem 0;
+    }
+
+    .biodata-title-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.35rem;
+      margin-top: 0.35rem;
+    }
+
+    .biodata-butler-title {
+      margin: 0;
+      font-family: "Butler", "Cinzel Decorative", "Cinzel", Georgia, "Times New Roman", serif;
+      font-size: clamp(2.75rem, 5.4vw, 4rem);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      line-height: 1.1;
+      color: var(--bright-ink);
+      text-transform: uppercase;
+    }
+
+    .biodata-gif-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #EFF5FD 0%, #DCE8F8 100%);
+      border: 1.5px solid var(--bright-border);
+      box-shadow: 0 6px 16px rgba(17, 27, 46, 0.1);
+      flex-shrink: 0;
+    }
+
+    .waving-hand-gesture {
+      display: inline-block;
+      font-size: 2.35rem;
+      line-height: 1;
+      transform-origin: 72% 75%;
+      animation: waveGestureRight 2.1s ease-in-out infinite;
+      user-select: none;
+    }
+
+    .profile-role-kicker {
+      font-family: "Michroma", var(--font-cinematic), sans-serif;
+      font-size: clamp(0.64rem, 0.78vw, 0.74rem);
+      font-weight: 400;
+      letter-spacing: 0.03em;
+      line-height: 1.35;
+      text-transform: uppercase;
+      color: var(--slate-deep);
+      white-space: nowrap;
+      margin-bottom: 0.7rem;
+    }
+
+    .profile-card .profile-name {
+      font-size: 1.45rem;
+      line-height: 1.25;
+      margin-bottom: 0.35rem;
+    }
+
+    .profile-card .profile-program-line {
+      font-size: 0.96rem;
+      line-height: 1.5;
+      color: var(--bright-body);
+      margin-bottom: 0.65rem;
+    }
+
+    .profile-card .profile-status-badge {
+      font-size: 0.85rem;
+      padding: 0.25rem 0.7rem;
+      margin-bottom: 1.05rem;
+    }
+
+    .profile-card .btn {
+      font-size: 0.95rem;
+      padding: 0.65rem 1.2rem;
+    }
+
+    @keyframes waveGestureRight {
+      0%, 100% {
+        transform: rotate(0deg);
+      }
+      15% {
+        transform: rotate(18deg);
+      }
+      30% {
+        transform: rotate(-10deg);
+      }
+      45% {
+        transform: rotate(16deg);
+      }
+      60% {
+        transform: rotate(-6deg);
+      }
+      75% {
+        transform: rotate(10deg);
+      }
+    }
+
+    @media (max-width: 680px) {
+      .profile-role-kicker {
+        white-space: normal;
+        font-size: 0.78rem;
+      }
+
+      .biodata-gif-badge {
+        width: 58px;
+        height: 58px;
+      }
+
+      .waving-hand-gesture {
+        font-size: 1.9rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .waving-hand-gesture {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html">
+        <span class="brand-title">Zulfikar's Portfolio</span>
+      </a>
+
+      <div class="header-nav-group">
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="index.html">Home</a></li>
+            <li><a class="nav-link active" href="biodata.html">Biodata</a></li>
+            <li><a class="nav-link" href="experience.html">Experience</a></li>
+            <li><a class="nav-link" href="skills.html">Skills</a></li>
+            <li><a class="nav-link" href="education.html">Education</a></li>
+            <li><a class="nav-link" href="project.html">Projects</a></li>
+            <li><a class="nav-link" href="family.html">Family</a></li>
+            <li><a class="nav-link" href="gallery.html">Gallery</a></li>
+            <li><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <form class="header-search-form" id="portfolio-search-form" action="index.html" method="get" aria-label="Search Portfolio">
+          <label class="visually-hidden" for="portfolio-search">Search portfolio sections</label>
+          <input
+            class="header-search-input"
+            id="portfolio-search"
+            name="q"
+            type="search"
+            list="portfolio-destinations"
+            placeholder="Search section..."
+          />
+          <datalist id="portfolio-destinations">
+            <option value="Home"></option>
+            <option value="Biodata"></option>
+            <option value="Experience"></option>
+            <option value="Skills"></option>
+            <option value="Education"></option>
+            <option value="Projects"></option>
+            <option value="Family"></option>
+            <option value="Gallery"></option>
+            <option value="Contact"></option>
+          </datalist>
+          <button class="header-search-btn" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="biodata">
+      <div class="container">
+        <div class="section-marquee-bar" role="region" aria-label="Biodata highlights ticker">
+          <div class="section-marquee-track">
+            <div class="section-marquee-group">
+              <span class="section-marquee-item">Personal Profile &bull; Muhammad Zulfikar Bin S.Fendi <span class="section-marquee-dot" aria-hidden="true">◆</span></span>
+              <span class="section-marquee-item">Student ID: 2024753019 <span class="section-marquee-dot" aria-hidden="true">◆</span></span>
+              <span class="section-marquee-item">Diploma in Information Management (UiTM) <span class="section-marquee-dot" aria-hidden="true">◆</span></span>
+              <span class="section-marquee-item">Aspiring Archivist &bull; YEF MSIA Internship Completed <span class="section-marquee-dot" aria-hidden="true">◆</span></span>
+            </div>
+            <div class="section-marquee-group" aria-hidden="true">
+              <span class="section-marquee-item">Personal Profile &bull; Muhammad Zulfikar Bin S.Fendi <span class="section-marquee-dot">◆</span></span>
+              <span class="section-marquee-item">Student ID: 2024753019 <span class="section-marquee-dot">◆</span></span>
+              <span class="section-marquee-item">Diploma in Information Management (UiTM) <span class="section-marquee-dot">◆</span></span>
+              <span class="section-marquee-item">Aspiring Archivist &bull; YEF MSIA Internship Completed <span class="section-marquee-dot">◆</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="biodata-hero-header">
+          <span class="eyebrow">Personal Profile</span>
+          <div class="biodata-title-row">
+            <h1 class="biodata-butler-title">Biodata</h1>
+            <div class="biodata-gif-badge" aria-hidden="true">
+              <span class="waving-hand-gesture">👋</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-grid" style="margin-bottom: 1.5rem;">
+          <article class="card clean-card">
+            <h2 class="cinematic-heading">Personal Background</h2>
+            <table class="info-table">
+              <tbody>
+                <tr>
+                  <th>Full Name</th>
+                  <td><b>Muhammad Zulfikar Bin S.Fendi</b></td>
+                </tr>
+                <tr>
+                  <th>Student ID</th>
+                  <td><b>2024753019</b></td>
+                </tr>
+                <tr>
+                  <th>Programme</th>
+                  <td><b>Diploma in Information Management</b></td>
+                </tr>
+                <tr>
+                  <th>Institution</th>
+                  <td><b>Universiti Teknologi MARA (UiTM)</b></td>
+                </tr>
+                <tr>
+                  <th>Internship</th>
+                  <td><b>Completed internship at Youth Empowerment Foundation Malaysia (YEF MSIA)</b></td>
+                </tr>
+                <tr>
+                  <th>Career Goal</th>
+                  <td><b>To pursue a career as an archivist</b></td>
+                </tr>
+              </tbody>
+            </table>
+          </article>
+
+          <aside class="profile-card">
+            <p class="profile-role-kicker"><b>Information Management Student</b></p>
+            <img class="profile-avatar" src="zulbiodata.png" alt="Portrait of Muhammad Zulfikar Bin S.Fendi" />
+            <h2 class="profile-name">Muhammad Zulfikar</h2>
+            <p class="profile-program-line">Diploma in Information Management &bull; UiTM</p>
+            <span class="card-badge profile-status-badge">Internship Completed</span>
+            <div class="btn-row" style="justify-content: center;">
+              <a class="btn btn-primary" href="experience.html">Experience</a>
+              <a class="btn btn-secondary" href="contact.html">Contact</a>
+            </div>
+          </aside>
+        </div>
+
+        <article class="card clean-card about-full-card">
+          <h2 class="cinematic-heading">About Me</h2>
+          <p>
+            I am a Diploma in Information Management student at Universiti Teknologi MARA (UiTM), with an interest in records management, information systems, and digital content. I enjoy learning new things, developing my skills, and gaining practical experience.
+          </p>
+          <p>
+            I have successfully completed my internship at Youth Empowerment Foundation Malaysia (YEF MSIA), where I gained hands-on experience in administrative tasks, filing, records organisation, website updates, promotional materials, and event support.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="bottom">
+    <div class="container">
+      <div class="footer-columns">
+        <div class="footer-col-left">
+          <h2 class="footer-heading">Personal Portfolio</h2>
+          <p class="footer-desc">
+            Designed and maintained by Muhammad Zulfikar Bin S.Fendi as part of the IMD318 Individual Project.
+          </p>
+        </div>
+        <div class="footer-col-right">
+          <h2 class="footer-heading">Academic</h2>
+          <p class="footer-meta">IMD318</p>
+          <p class="footer-meta">Universiti Teknologi MARA</p>
+
+          <p class="footer-meta">Website Created: 08 November 2026</p>
+          <p class="footer-meta">Last Updated: 11 December 2026</p>
+
+        </div>
+      </div>
+      <hr class="footer-divider" />
+
+
+<div class="footer-sitemap">
+  <h2 class="footer-heading">Site Map</h2>
+
+  <nav aria-label="Footer Site Map">
+    <ul class="footer-sitemap-list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="biodata.html">Biodata</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="project.html">Projects</a></li>
+      <li><a href="family.html">Family</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</div>
+
+
+      <p class="footer-copyright">
+        &copy; 2026 Muhammad Zulfikar. All Rights Reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const searchForm = document.getElementById("portfolio-search-form");
+      const searchInput = document.getElementById("portfolio-search");
+      const sectionRoutes = {
+        "home": "index.html",
+        "index": "index.html",
+        "biodata": "biodata.html",
+        "profile": "biodata.html",
+        "experience": "experience.html",
+        "internship": "experience.html",
+        "skills": "skills.html",
+        "skill": "skills.html",
+        "education": "education.html",
+        "study": "education.html",
+        "project": "project.html",
+        "projects": "project.html",
+        "family": "family.html",
+        "gallery": "gallery.html",
+        "photos": "gallery.html",
+        "contact": "contact.html"
+      };
+
+      function resolveSectionRoute(rawQuery) {
+        const query = rawQuery.trim().toLowerCase();
+        if (!query) return null;
+        if (sectionRoutes[query]) return sectionRoutes[query];
+
+        const tokens = query.split(/\s+/);
+        for (const token of tokens) {
+          if (sectionRoutes[token]) return sectionRoutes[token];
+        }
+
+        const matchedKey = Object.keys(sectionRoutes).find(function (key) {
+          return key.includes(query) || query.includes(key);
+        });
+        return matchedKey ? sectionRoutes[matchedKey] : null;
+      }
+
+      if (searchForm && searchInput) {
+        searchForm.addEventListener("submit", function (event) {
+          event.preventDefault();
+          const destination = resolveSectionRoute(searchInput.value);
+          if (!searchInput.value.trim()) {
+            searchInput.focus();
+            return;
+          }
+          if (destination) {
+            window.location.href = destination;
+          } else {
+            alert("Section not found. Please choose Home, Biodata, Experience, Skills, Education, Projects, Family, Gallery, or Contact.");
+          }
+        });
+      }
+    })();
+  </script>
+  <script src="welcome-notification.js"></script>
+  <script src="page-transition.js"></script>
+</body>
+</html>

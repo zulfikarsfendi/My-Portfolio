@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Zulfikar's Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-shell" id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html">
+        <span class="brand-title">Zulfikar's Portfolio</span>
+      </a>
+
+      <div class="header-nav-group">
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="index.html">Home</a></li>
+            <li><a class="nav-link" href="biodata.html">Biodata</a></li>
+            <li><a class="nav-link" href="experience.html">Experience</a></li>
+            <li><a class="nav-link" href="skills.html">Skills</a></li>
+            <li><a class="nav-link" href="education.html">Education</a></li>
+            <li><a class="nav-link active" href="project.html">Projects</a></li>
+            <li><a class="nav-link" href="family.html">Family</a></li>
+            <li><a class="nav-link" href="gallery.html">Gallery</a></li>
+            <li><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <form class="header-search-form" id="portfolio-search-form" action="index.html" method="get" aria-label="Search Portfolio">
+          <label class="visually-hidden" for="portfolio-search">Search portfolio sections</label>
+          <input
+            class="header-search-input"
+            id="portfolio-search"
+            name="q"
+            type="search"
+            list="portfolio-destinations"
+            placeholder="Search section..."
+          />
+          <datalist id="portfolio-destinations">
+            <option value="Home"></option>
+            <option value="Biodata"></option>
+            <option value="Experience"></option>
+            <option value="Skills"></option>
+            <option value="Education"></option>
+            <option value="Projects"></option>
+            <option value="Family"></option>
+            <option value="Gallery"></option>
+            <option value="Contact"></option>
+          </datalist>
+          <button class="header-search-btn" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="projects-showcase-section section" id="projects">
+      <div class="container">
+        <div class="section-marquee-bar" role="region" aria-label="Featured projects ticker">
+          <div class="section-marquee-track">
+            <div class="section-marquee-group">
+              <span class="section-marquee-item">Afnan Rare Reef Short Teaser Video &bull; IMD316 <span class="section-marquee-dot" aria-hidden="true">◆</span></span>
+              <span class="section-marquee-item">SAMS Database &bull; Structured Information System <span class="section-marquee-dot" aria-hidden="true">◆</span></span>
+              <span class="section-marquee-item">FlipHTML5 Magazine &bull; IMD263 Digital Publication <span class="section-marquee-dot" aria-hidden="true">◆</span></span>
+            </div>
+            <div class="section-marquee-group" aria-hidden="true">
+              <span class="section-marquee-item">Afnan Rare Reef Short Teaser Video &bull; IMD316 <span class="section-marquee-dot">◆</span></span>
+              <span class="section-marquee-item">SAMS Database &bull; Structured Information System <span class="section-marquee-dot">◆</span></span>
+              <span class="section-marquee-item">FlipHTML5 Magazine &bull; IMD263 Digital Publication <span class="section-marquee-dot">◆</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="projects-showcase-header">
+          <h1 class="projects-showcase-title">
+            <span class="projects-accent-arrow" aria-hidden="true">&#9664;</span>
+            <span>FEATURED PROJECTS</span>
+          </h1>
+          <p class="projects-showcase-subtitle">
+            Academic, multimedia, and digital projects that highlight my coursework, practical skills, and external links.
+          </p>
+        </div>
+
+        <div class="projects-showcase-grid">
+          <!-- 1. Afnan Rare Reef Short Teaser Video -->
+          <article class="project-showcase-card">
+            <div class="project-thumb-wrap">
+              <img
+                class="project-thumb-img"
+                src="rarereef.jpeg"
+                alt="Afnan Rare Reef Short Teaser Video preview"
+              />
+            </div>
+            <div class="project-card-body">
+              <h2 class="project-card-title">Afnan Rare Reef Short Teaser Video</h2>
+              <p class="project-card-desc">
+                Short promotional teaser video and visual concept created for IMD316 coursework showcasing the aquatic scent profile of Afnan Rare Reef.
+              </p>
+              <a
+                class="project-ext-link"
+                href="https://youtu.be/ilE1vx-XpTw?si=oMOtzwgct9raawEJ"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Click Here &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- 2. SAMS Database -->
+          <article class="project-showcase-card">
+            <div class="project-thumb-wrap">
+              <img
+                class="project-thumb-img"
+                src="sams.png"
+                alt="SAMS Database preview"
+              />
+            </div>
+            <div class="project-card-body">
+              <h2 class="project-card-title">SAMS Database</h2>
+              <p class="project-card-desc">
+                Structured database and record management project organized for accurate retrieval, data consistency, and systematic information handling.
+              </p>
+              <a
+                class="project-ext-link"
+                href="https://youtu.be/-DdYgg_UMJ4"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Click Here &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- 3. FlipHTML5 Magazine -->
+          <article class="project-showcase-card">
+            <div class="project-thumb-wrap">
+              <img
+                class="project-thumb-img"
+                src="megazine.png"
+                alt="FlipHTML5 Magazine preview"
+              />
+            </div>
+            <div class="project-card-body">
+              <h2 class="project-card-title">FlipHTML5 Magazine</h2>
+              <p class="project-card-desc">
+                Interactive digital flipbook magazine combining structured editorial layout, visual storytelling, and accessible online presentation.
+              </p>
+              <a
+                class="project-ext-link"
+                href="https://online.fliphtml5.com/pncue/IMD263-MEGAZINE-GROUP-T74s/#p=1"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Click Here &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="bottom">
+    <div class="container">
+      <div class="footer-columns">
+        <div class="footer-col-left">
+          <h2 class="footer-heading">Personal Portfolio</h2>
+          <p class="footer-desc">
+            Designed and maintained by Muhammad Zulfikar Bin S.Fendi as part of the IMD318 Individual Project.
+          </p>
+        </div>
+        <div class="footer-col-right">
+          <h2 class="footer-heading">Academic</h2>
+          <p class="footer-meta">IMD318</p>
+          <p class="footer-meta">Universiti Teknologi MARA</p>
+
+          <p class="footer-meta">Website Created: 08 November 2026</p>
+          <p class="footer-meta">Last Updated: 11 December 2026</p>
+          
+        </div>
+      </div>
+      <hr class="footer-divider" />
+
+
+<div class="footer-sitemap">
+  <h2 class="footer-heading">Site Map</h2>
+
+  <nav aria-label="Footer Site Map">
+    <ul class="footer-sitemap-list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="biodata.html">Biodata</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="project.html">Projects</a></li>
+      <li><a href="family.html">Family</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</div>
+
+
+      <p class="footer-copyright">
+        &copy; 2026 Muhammad Zulfikar. All Rights Reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const searchForm = document.getElementById("portfolio-search-form");
+      const searchInput = document.getElementById("portfolio-search");
+      const sectionRoutes = {
+        "home": "index.html",
+        "index": "index.html",
+        "biodata": "biodata.html",
+        "profile": "biodata.html",
+        "experience": "experience.html",
+        "internship": "experience.html",
+        "skills": "skills.html",
+        "skill": "skills.html",
+        "education": "education.html",
+        "study": "education.html",
+        "project": "project.html",
+        "projects": "project.html",
+        "family": "family.html",
+        "gallery": "gallery.html",
+        "photos": "gallery.html",
+        "contact": "contact.html"
+      };
+
+      function resolveSectionRoute(rawQuery) {
+        const query = rawQuery.trim().toLowerCase();
+        if (!query) return null;
+        if (sectionRoutes[query]) return sectionRoutes[query];
+
+        const tokens = query.split(/\s+/);
+        for (const token of tokens) {
+          if (sectionRoutes[token]) return sectionRoutes[token];
+        }
+
+        const matchedKey = Object.keys(sectionRoutes).find(function (key) {
+          return key.includes(query) || query.includes(key);
+        });
+        return matchedKey ? sectionRoutes[matchedKey] : null;
+      }
+
+      if (searchForm && searchInput) {
+        searchForm.addEventListener("submit", function (event) {
+          event.preventDefault();
+          const destination = resolveSectionRoute(searchInput.value);
+          if (!searchInput.value.trim()) {
+            searchInput.focus();
+            return;
+          }
+          if (destination) {
+            window.location.href = destination;
+          } else {
+            alert("Section not found. Please choose Home, Biodata, Experience, Skills, Education, Projects, Family, Gallery, or Contact.");
+          }
+        });
+      }
+    })();
+  </script>
+  <script src="welcome-notification.js"></script>
+  <script src="page-transition.js"></script>
+</body>
+</html>

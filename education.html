@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Education | Zulfikar's Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-shell" id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html">
+        <span class="brand-title">Zulfikar's Portfolio</span>
+      </a>
+
+      <div class="header-nav-group">
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="index.html">Home</a></li>
+            <li><a class="nav-link" href="biodata.html">Biodata</a></li>
+            <li><a class="nav-link" href="experience.html">Experience</a></li>
+            <li><a class="nav-link" href="skills.html">Skills</a></li>
+            <li><a class="nav-link active" href="education.html">Education</a></li>
+            <li><a class="nav-link" href="project.html">Projects</a></li>
+            <li><a class="nav-link" href="family.html">Family</a></li>
+            <li><a class="nav-link" href="gallery.html">Gallery</a></li>
+            <li><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <form class="header-search-form" id="portfolio-search-form" action="index.html" method="get" aria-label="Search Portfolio">
+          <label class="visually-hidden" for="portfolio-search">Search portfolio sections</label>
+          <input
+            class="header-search-input"
+            id="portfolio-search"
+            name="q"
+            type="search"
+            list="portfolio-destinations"
+            placeholder="Search section..."
+          />
+          <datalist id="portfolio-destinations">
+            <option value="Home"></option>
+            <option value="Biodata"></option>
+            <option value="Experience"></option>
+            <option value="Skills"></option>
+            <option value="Education"></option>
+            <option value="Projects"></option>
+            <option value="Family"></option>
+            <option value="Gallery"></option>
+            <option value="Contact"></option>
+          </datalist>
+          <button class="header-search-btn" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-marquee-bar" role="region" aria-label="Education milestones ticker">
+          <div class="section-marquee-track">
+            <div class="section-marquee-group">
+              <span class="section-marquee-item">Universiti Teknologi MARA (UiTM) &bull; 2023–2027 <span class="section-marquee-dot" aria-hidden="true">◆</span></span>
+              <span class="section-marquee-item">SMK Seri Gading (SPM) &bull; 2018–2022 <span class="section-marquee-dot" aria-hidden="true">◆</span></span>
+              <span class="section-marquee-item">SK Pintas Raya &bull; 2012–2017 <span class="section-marquee-dot" aria-hidden="true">◆</span></span>
+              <span class="section-marquee-item">Tadika Agama Johor (TAJ) &bull; 2009–2011 <span class="section-marquee-dot" aria-hidden="true">◆</span></span>
+            </div>
+            <div class="section-marquee-group" aria-hidden="true">
+              <span class="section-marquee-item">Universiti Teknologi MARA (UiTM) &bull; 2023–2027 <span class="section-marquee-dot">◆</span></span>
+              <span class="section-marquee-item">SMK Seri Gading (SPM) &bull; 2018–2022 <span class="section-marquee-dot">◆</span></span>
+              <span class="section-marquee-item">SK Pintas Raya &bull; 2012–2017 <span class="section-marquee-dot">◆</span></span>
+              <span class="section-marquee-item">Tadika Agama Johor (TAJ) &bull; 2009–2011 <span class="section-marquee-dot">◆</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="education-panel">
+          <div class="education-header">
+            <span class="education-eyebrow">Academic Milestones</span>
+            <h1 class="education-heading">My Education Journey</h1>
+            <p class="education-subtitle">
+              Key stages of my academic background from higher education down to early childhood learning.
+            </p>
+          </div>
+
+          <div class="education-grid">
+            <!-- 1. UiTM -->
+            <article class="education-card">
+              <span class="education-icon-box" aria-label="UiTM Image">
+                <img
+  class="education-logo-img"
+  src="uitm.png"
+  alt="Universiti Teknologi MARA (UiTM) logo"
+  usemap="#uitm-map"
+  onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+/>
+                <span class="education-logo-fallback" style="display: none;">UiTM</span>
+              </span>
+              <map name="uitm-map" aria-label="UiTM logo link">
+  <area
+  shape="default"
+  href="https://www.uitm.edu.my/"
+  alt="Visit Universiti Teknologi MARA official website"
+  target="_blank"
+  rel="noopener noreferrer"
+/>
+</map>
+              <div class="education-content">
+                <h2 class="education-school-name">UNIVERSITI TEKNOLOGI MARA (UiTM)</h2>
+                <p class="education-level-label">Diploma in Information Management</p>
+                <span class="education-period-badge is-current">2024&ndash;2027</span>
+                <p class="education-description">
+                  Higher education focusing on records, information systems, and digital management.
+                </p>
+              </div>
+            </article>
+
+            <!-- 2. SMK SERI GADING -->
+            <article class="education-card">
+              <span class="education-icon-box" aria-label="SMK SERI GADING Image">
+                <img
+                  class="education-logo-img"
+                  src="sega.png"
+                  alt="SMK SERI GADING logo"
+                  usemap="#sega-map"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                />
+                <span class="education-logo-fallback" style="display: none;">SMKSG</span>
+              </span>
+
+              <map name="sega-map" aria-label="sega logo link">
+  <area
+    shape="default"
+    href="https://smkserigading18.blogspot.com/"
+    alt="Visit SMK Seri Gading website"
+    target="_blank"
+    rel="noopener noreferrer"
+  />
+</map>
+
+              <div class="education-content">
+                <h2 class="education-school-name">SMK SERI GADING</h2>
+                <p class="education-level-label">Secondary School &ndash; SPM (Form 1&ndash;5)</p>
+                <span class="education-period-badge">2018&ndash;2022</span>
+                <p class="education-description">
+                  Secondary education completed through SPM with academic and co-curricular involvement.
+                </p>
+              </div>
+            </article>
+
+            <!-- 3. SK PINTAS RAYA -->
+            <article class="education-card">
+              <span class="education-icon-box" aria-label="SK PINTAS RAYA Image">
+                <img
+                  class="education-logo-img"
+                  src="skpr.png"
+                  alt="SK PINTAS RAYA logo"
+                  usemap="#skpr-map"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                />
+                <span class="education-logo-fallback" style="display: none;">SKPR</span>
+              </span>
+
+              <map name="skpr-map" aria-label="skpr logo link">
+  <area
+    shape="default"
+    href="https://skprbp.zoom-a.com/"
+    alt="Visit SK Pintas Raya website"
+    target="_blank"
+    rel="noopener noreferrer"
+  />
+</map>
+
+              <div class="education-content">
+                <h2 class="education-school-name">SK PINTAS RAYA</h2>
+                <p class="education-level-label">Primary School (Standard 1&ndash;6)</p>
+                <span class="education-period-badge">2012&ndash;2017</span>
+                <p class="education-description">
+                  Core primary schooling building literacy, numeracy, and teamwork habits.
+                </p>
+              </div>
+            </article>
+
+            <!-- 4. TADIKA AGAMA JOHOR (Earliest school at the bottom) -->
+            <article class="education-card">
+              <span class="education-icon-box" aria-label="TADIKA AGAMA JOHOR Image">
+                <img
+                  class="education-logo-img"
+                  src="taj.png"
+                  alt="TADIKA AGAMA JOHOR logo"
+                  usemap="#taj-map"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                />
+                <span class="education-logo-fallback" style="display: none;">TAJ</span>
+              </span>
+
+              <map name="taj-map" aria-label="TAJ logo link">
+  <area
+    shape="default"
+    href="https://tadikaagamajohor.blogspot.com/"
+    alt="Visit Tadika Agama Johor website"
+    target="_blank"
+    rel="noopener noreferrer"
+  />
+</map>
+
+              <div class="education-content">
+                <h2 class="education-school-name">TADIKA AGAMA JOHOR (TAJ)</h2>
+                <p class="education-level-label">Early Childhood Education (Age 4&ndash;6)</p>
+                <span class="education-period-badge">2009&ndash;2011</span>
+                <p class="education-description">
+                  Foundational early learning and basic religious education prior to primary school.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="back-to-top-wrap">
+  <a href="#top" class="back-to-top-link" aria-label="Back to top">
+    Back to Top &uarr;
+  </a>
+</div>
+
+  <footer class="site-footer" id="bottom">
+    <div class="container">
+      <div class="footer-columns">
+        <div class="footer-col-left">
+          <h2 class="footer-heading">Personal Portfolio</h2>
+          <p class="footer-desc">
+            Designed and maintained by Muhammad Zulfikar Bin S.Fendi as part of the IMD318 Individual Project.
+          </p>
+        </div>
+        <div class="footer-col-right">
+          <h2 class="footer-heading">Academic</h2>
+          <p class="footer-meta">IMD318</p>
+          <p class="footer-meta">Universiti Teknologi MARA</p>
+
+          <p class="footer-meta">Website Created: 08 November 2026</p>
+          <p class="footer-meta">Last Updated: 11 December 2026</p>
+
+        </div>
+      </div>
+      <hr class="footer-divider" />
+
+
+<div class="footer-sitemap">
+  <h2 class="footer-heading">Site Map</h2>
+
+  <nav aria-label="Footer Site Map">
+    <ul class="footer-sitemap-list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="biodata.html">Biodata</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="project.html">Projects</a></li>
+      <li><a href="family.html">Family</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</div>
+
+
+      <p class="footer-copyright">
+        &copy; 2026 Muhammad Zulfikar. All Rights Reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const searchForm = document.getElementById("portfolio-search-form");
+      const searchInput = document.getElementById("portfolio-search");
+      const sectionRoutes = {
+        "home": "index.html",
+        "index": "index.html",
+        "biodata": "biodata.html",
+        "profile": "biodata.html",
+        "experience": "experience.html",
+        "internship": "experience.html",
+        "skills": "skills.html",
+        "skill": "skills.html",
+        "education": "education.html",
+        "study": "education.html",
+        "project": "project.html",
+        "projects": "project.html",
+        "family": "family.html",
+        "gallery": "gallery.html",
+        "photos": "gallery.html",
+        "contact": "contact.html"
+      };
+
+      function resolveSectionRoute(rawQuery) {
+        const query = rawQuery.trim().toLowerCase();
+        if (!query) return null;
+        if (sectionRoutes[query]) return sectionRoutes[query];
+
+        const tokens = query.split(/\s+/);
+        for (const token of tokens) {
+          if (sectionRoutes[token]) return sectionRoutes[token];
+        }
+
+        const matchedKey = Object.keys(sectionRoutes).find(function (key) {
+          return key.includes(query) || query.includes(key);
+        });
+        return matchedKey ? sectionRoutes[matchedKey] : null;
+      }
+
+      if (searchForm && searchInput) {
+        searchForm.addEventListener("submit", function (event) {
+          event.preventDefault();
+          const destination = resolveSectionRoute(searchInput.value);
+          if (!searchInput.value.trim()) {
+            searchInput.focus();
+            return;
+          }
+          if (destination) {
+            window.location.href = destination;
+          } else {
+            alert("Section not found. Please choose Home, Biodata, Experience, Skills, Education, Projects, Family, Gallery, or Contact.");
+          }
+        });
+      }
+    })();
+  </script>
+  <script src="welcome-notification.js"></script>
+  <script src="page-transition.js"></script>
+</body>
+</html>
