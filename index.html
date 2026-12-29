@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Zulfikar's Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@600;700;800&family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Quicksand:wght@600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body id="top">
+  
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html">
+        <span class="brand-title">Zulfikar's Portfolio</span>
+      </a>
+
+      <div class="header-nav-group">
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li><a class="nav-link active" href="index.html">Home</a></li>
+            <li><a class="nav-link" href="biodata.html">Biodata</a></li>
+            <li><a class="nav-link" href="experience.html">Experience</a></li>
+            <li><a class="nav-link" href="skills.html">Skills</a></li>
+            <li><a class="nav-link" href="education.html">Education</a></li>
+            <li><a class="nav-link" href="project.html">Projects</a></li>
+            <li><a class="nav-link" href="family.html">Family</a></li>
+            <li><a class="nav-link" href="gallery.html">Gallery</a></li>
+            <li><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <form class="header-search-form" id="portfolio-search-form" action="index.html" method="get" aria-label="Search Portfolio">
+          <label class="visually-hidden" for="portfolio-search">Search portfolio sections</label>
+          <input
+            class="header-search-input"
+            id="portfolio-search"
+            name="q"
+            type="search"
+            list="portfolio-destinations"
+            placeholder="Search section..."
+          />
+          <datalist id="portfolio-destinations">
+            <option value="Home"></option>
+            <option value="Biodata"></option>
+            <option value="Experience"></option>
+            <option value="Education"></option>
+            <option value="Projects"></option>
+            <option value="Family"></option>
+            <option value="Gallery"></option>
+            <option value="Contact"></option>
+          </datalist>
+          <button class="header-search-btn" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-banner" id="home">
+      <div class="hero-shimmer-backdrop" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="home-marquee-bar" role="region" aria-label="Portfolio highlights ticker">
+          <div class="home-marquee-track">
+            <div class="home-marquee-group">
+              <span class="home-marquee-item">Muhammad Zulfikar Bin S.Fendi <span class="home-marquee-dot" aria-hidden="true">◆</span></span>
+              <span class="home-marquee-item">Student ID: 2024753019 <span class="home-marquee-dot" aria-hidden="true">◆</span></span>
+              <span class="home-marquee-item">IMD318 Individual Portfolio <span class="home-marquee-dot" aria-hidden="true">◆</span></span>
+              <span class="home-marquee-item">Diploma in Information Management &bull; UiTM <span class="home-marquee-dot" aria-hidden="true">◆</span></span>
+            </div>
+            <div class="home-marquee-group" aria-hidden="true">
+              <span class="home-marquee-item">Muhammad Zulfikar Bin S.Fendi <span class="home-marquee-dot">◆</span></span>
+              <span class="home-marquee-item">Student ID: 2024753019 <span class="home-marquee-dot">◆</span></span>
+              <span class="home-marquee-item">IMD318 Individual Portfolio <span class="home-marquee-dot">◆</span></span>
+              <span class="home-marquee-item">Diploma in Information Management &bull; UiTM <span class="home-marquee-dot">◆</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <div class="hero-left-column">
+            <!-- Analog + Digital Horological Chronometer Frame Above Main Name Box -->
+            <div class="live-clock-frame chrono-hybrid-frame" role="region" aria-label="Analog and Digital Clock Displaying Day, Date and Time">
+              <div class="chrono-rivet chrono-rivet-tl" aria-hidden="true"></div>
+              <div class="chrono-rivet chrono-rivet-tr" aria-hidden="true"></div>
+              <div class="chrono-rivet chrono-rivet-bl" aria-hidden="true"></div>
+              <div class="chrono-rivet chrono-rivet-br" aria-hidden="true"></div>
+
+              <!-- Live Analog Clock Dial -->
+              <div class="analog-watch-dial" aria-hidden="true">
+                <span class="analog-tick tick-12"></span>
+                <span class="analog-tick tick-1"></span>
+                <span class="analog-tick tick-2"></span>
+                <span class="analog-tick tick-3"></span>
+                <span class="analog-tick tick-4"></span>
+                <span class="analog-tick tick-5"></span>
+                <span class="analog-tick tick-6"></span>
+                <span class="analog-tick tick-7"></span>
+                <span class="analog-tick tick-8"></span>
+                <span class="analog-tick tick-9"></span>
+                <span class="analog-tick tick-10"></span>
+                <span class="analog-tick tick-11"></span>
+
+                <div class="analog-hand analog-hour-hand" id="analog-hour-hand"></div>
+                <div class="analog-hand analog-minute-hand" id="analog-minute-hand"></div>
+                <div class="analog-hand analog-second-hand" id="analog-second-hand"></div>
+                <div class="analog-center-cap"></div>
+              </div>
+
+              <!-- Integrated Digital Time + Day & Date Readout -->
+              <div class="chrono-hybrid-body">
+                <div class="chrono-digital-pod">
+                  <span class="chrono-oswald-heading">LIVE TIME</span>
+                  <time class="chrono-quicksand-time" id="live-time">09:24:00 PM</time>
+                </div>
+
+                <div class="chrono-calendar-strip">
+                  <div class="chrono-badge-item">
+                    <span class="live-clock-dot" aria-hidden="true"></span>
+                    <span class="chrono-oswald-label">DAY</span>
+                    <span class="chrono-oswald-value" id="live-day">Thursday</span>
+                  </div>
+
+                  <span class="chrono-sep" aria-hidden="true">&bull;</span>
+
+                  <div class="chrono-badge-item">
+                    <span class="chrono-oswald-label">DATE</span>
+                    <time class="chrono-oswald-value chrono-date-text" id="live-date">10 December 2026</time>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-soft-midnight-panel">
+              <div class="hero-greeting">Hello! I'm</div>
+
+              <div class="hero-name-spotlight">
+                <h1 class="wide-hero-name">
+                  MUHAMMAD ZULFIKAR <span class="hero-name-accent">BIN S.FENDI</span>
+                </h1>
+              </div>
+
+              <div class="hero-role-line">
+                <span class="hero-role-prefix">An</span>
+                <span class="hero-role-highlight">Information Management Student</span>
+              </div>
+
+              
+<p class="hero-subtitle">
+  I am a <strong>Diploma in Information Management</strong>
+  student at <abbr title="Universiti Teknologi MARA">UiTM</abbr>,
+  with valuable internship experience at
+  <em>Youth Empowerment Foundation Malaysia (YEF MSIA)</em>.
+  Passionate about <u>learning, gaining new experiences</u>,
+  and continuously developing my skills for the future.
+  My academic journey represents an important 1<sup>st</sup>
+  step towards my career, with knowledge such as H<sub>2</sub>O
+  as a simple example of subscript formatting.
+</p>
+
+<pre class="hero-text-format">Name       : Muhammad Zulfikar
+Programme  : Diploma in Information Management
+University : UiTM</pre>
+
+              <div class="btn-row">
+                <a class="btn btn-primary" href="biodata.html">View My Profile &#8599;</a>
+                <a class="btn btn-secondary" href="contact.html">Contact</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual-frame">
+            <div class="hero-glow-ring" aria-hidden="true"></div>
+            <div class="hero-portrait-card">
+              <div class="hero-portrait-top-glow" aria-hidden="true"></div>
+              <img class="hero-portrait-img" src="zulbiodata.png" alt="Portrait of Muhammad Zulfikar bin S. Fendi" />
+              <div class="hero-portrait-caption">
+                <div>
+                  <p class="hero-portrait-name">Muhammad Zulfikar</p>
+                  <p class="hero-portrait-sub">UiTM &bull; IMD318 Portfolio</p>
+                </div>
+                <a class="hero-portrait-pill" href="project.html">Projects</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="bottom">
+    <div class="container">
+      <div class="footer-columns">
+        <div class="footer-col-left">
+          <h2 class="footer-heading">Personal Portfolio</h2>
+          <p class="footer-desc">
+            Designed and maintained by Muhammad Zulfikar Bin S.Fendi as part of the IMD318 Individual Project.
+          </p>
+        </div>
+        <div class="footer-col-right">
+          <h2 class="footer-heading">Academic</h2>
+          <p class="footer-meta">IMD318</p>
+          <p class="footer-meta">Universiti Teknologi MARA</p>
+
+          <p class="footer-meta">Website Created: 08 November 2026</p>
+          <p class="footer-meta">Last Updated: 11 December 2026</p>
+
+        </div>
+      </div>
+      <hr class="footer-divider" />
+
+      
+<div class="footer-sitemap">
+  <h2 class="footer-heading">Site Map</h2>
+
+  <nav aria-label="Footer Site Map">
+    <ul class="footer-sitemap-list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="biodata.html">Biodata</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="project.html">Projects</a></li>
+      <li><a href="family.html">Family</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</div>
+
+
+      <p class="footer-copyright">
+        &copy; 2026 Muhammad Zulfikar. All Rights Reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      /* Live Analog Hands, Day, Date, and Quicksand Digital Time */
+      const dayEl = document.getElementById("live-day");
+      const dateEl = document.getElementById("live-date");
+      const timeEl = document.getElementById("live-time");
+      const hourHand = document.getElementById("analog-hour-hand");
+      const minuteHand = document.getElementById("analog-minute-hand");
+      const secondHand = document.getElementById("analog-second-hand");
+
+      function updateClockFrame() {
+        const now = new Date();
+        const hours = now.getHours();
+        const minutes = now.getMinutes();
+        const seconds = now.getSeconds();
+
+        if (dayEl) {
+          dayEl.textContent = now.toLocaleDateString("en-GB", { weekday: "long" });
+        }
+        if (dateEl) {
+          dateEl.textContent = now.toLocaleDateString("en-GB", {
+            day: "2-digit",
+            month: "long",
+            year: "numeric"
+          });
+        }
+        if (timeEl) {
+          timeEl.textContent = now.toLocaleTimeString("en-US", {
+            hour: "2-digit",
+            minute: "2-digit",
+            second: "2-digit",
+            hour12: true
+          });
+        }
+
+        if (hourHand && minuteHand && secondHand) {
+          const secondDeg = seconds * 6;
+          const minuteDeg = minutes * 6 + seconds * 0.1;
+          const hourDeg = ((hours % 12) + minutes / 60) * 30;
+          hourHand.style.transform = "translateX(-50%) rotate(" + hourDeg + "deg)";
+          minuteHand.style.transform = "translateX(-50%) rotate(" + minuteDeg + "deg)";
+          secondHand.style.transform = "translateX(-50%) rotate(" + secondDeg + "deg)";
+        }
+      }
+
+      updateClockFrame();
+      setInterval(updateClockFrame, 1000);
+
+      /* Header section search router */
+      const searchForm = document.getElementById("portfolio-search-form");
+      const searchInput = document.getElementById("portfolio-search");
+      const sectionRoutes = {
+        "home": "index.html",
+        "index": "index.html",
+        "biodata": "biodata.html",
+        "profile": "biodata.html",
+        "experience": "experience.html",
+        "internship": "experience.html",
+        "education": "education.html",
+        "study": "education.html",
+        "project": "project.html",
+        "projects": "project.html",
+        "family": "family.html",
+        "gallery": "gallery.html",
+        "photos": "gallery.html",
+        "contact": "contact.html"
+      };
+      if (searchForm && searchInput) {
+        searchForm.addEventListener("submit", function (event) {
+          event.preventDefault();
+          const query = searchInput.value.trim().toLowerCase();
+          if (!query) { searchInput.focus(); return; }
+          if (sectionRoutes[query]) { window.location.href = sectionRoutes[query]; return; }
+          const matchedKey = Object.keys(sectionRoutes).find(function (key) {
+            return key.includes(query) || query.includes(key);
+          });
+          if (matchedKey) { window.location.href = sectionRoutes[matchedKey]; }
+          else { alert("Section not found. Please choose Home, Biodata, Experience, Education, Projects, Family, Gallery, or Contact."); }
+        });
+      }
+    })();
+  </script>
+  <script src="welcome-notification.js"></script>
+  <script src="page-transition.js"></script>
+</body>
+</html>
